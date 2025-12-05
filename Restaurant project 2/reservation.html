@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reservation - La Dolce Vita</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+    <h1 class="logo">
+        La Dolce Vita<br>
+        <span>Located at the heart of Italy</span>
+    </h1>
+
+    <nav>
+        <a href="index.html">About us</a>
+        <a href="menu.html">Menu</a>
+        <a href="reservation.html">Reservation</a>
+    </nav>
+</header>
+
+<hr class="divider">
+
+<section class="reservation-hero">
+
+<div class="reservation-card">
+    
+    <h2>Table Reservation</h2>
+    <p class="reservation-text">Fill out the form to request a table.</p>
+
+    <form class="reservation-form">
+
+        <div class="form-row">
+            <label>
+                Name*
+                <input type="text" name="name" placeholder="Your full name" required>
+            </label>
+
+            <label>
+                Email*
+                <input required name="email" type="email" placeholder="you@example.com">
+            </label>
+        </div>
+
+        <div class="form-row">
+            <label>
+                Date*
+                <input type="date" name="date" required>
+            </label>
+
+            <label>
+                Time*
+                <input type="time" name="time" required>
+            </label>
+        </div>
+
+        <div class="form-row single">
+            <label>
+                Party Size*
+                <input placeholder="" type="number" min="1" max="20" name="party" required>
+            </label>
+        </div>
+
+        <button class="reserve-btn">Book a table</button>
+
+    </form>
+</div>
+
+</section>
+
+</div>
+
+</body>
+</html>
